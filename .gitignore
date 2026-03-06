@@ -1,0 +1,7 @@
+data/
+__pycache__/
+*.pyc
+models/
+processed/
+plots/
+.DS_Store
